@@ -1,0 +1,7 @@
+{
+  "name": "Safaiwale - Professional Cleaning Reimagined",
+  "description": "A high-conversion service platform for Safaiwale.in featuring instant quotes, enterprise onboarding, and AI-powered cleaning assistance.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
